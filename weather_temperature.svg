@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<rect width="100%" height="100%" fill="white"/>
+<text x="500" y="30" text-anchor="middle" font-size="21" font-family="Arial,sans-serif">Daily Mean Temperature (30 Days)</text>
+<line x1="78" y1="525.0" x2="965" y2="525.0" stroke="#dddddd"/>
+<text x="68" y="530.0" text-anchor="end" font-size="13" font-family="Arial,sans-serif">0°C</text>
+<line x1="78" y1="431.0" x2="965" y2="431.0" stroke="#dddddd"/>
+<text x="68" y="436.0" text-anchor="end" font-size="13" font-family="Arial,sans-serif">5°C</text>
+<line x1="78" y1="337.0" x2="965" y2="337.0" stroke="#dddddd"/>
+<text x="68" y="342.0" text-anchor="end" font-size="13" font-family="Arial,sans-serif">11°C</text>
+<line x1="78" y1="243.0" x2="965" y2="243.0" stroke="#dddddd"/>
+<text x="68" y="248.0" text-anchor="end" font-size="13" font-family="Arial,sans-serif">16°C</text>
+<line x1="78" y1="149.0" x2="965" y2="149.0" stroke="#dddddd"/>
+<text x="68" y="154.0" text-anchor="end" font-size="13" font-family="Arial,sans-serif">22°C</text>
+<line x1="78" y1="55.0" x2="965" y2="55.0" stroke="#dddddd"/>
+<text x="68" y="60.0" text-anchor="end" font-size="13" font-family="Arial,sans-serif">27°C</text>
+<text x="78.0" y="558" text-anchor="middle" font-size="12" font-family="Arial,sans-serif">11-06</text>
+<text x="230.9" y="558" text-anchor="middle" font-size="12" font-family="Arial,sans-serif">11-11</text>
+<text x="383.9" y="558" text-anchor="middle" font-size="12" font-family="Arial,sans-serif">11-16</text>
+<text x="536.8" y="558" text-anchor="middle" font-size="12" font-family="Arial,sans-serif">11-21</text>
+<text x="689.7" y="558" text-anchor="middle" font-size="12" font-family="Arial,sans-serif">11-26</text>
+<text x="842.7" y="558" text-anchor="middle" font-size="12" font-family="Arial,sans-serif">12-01</text>
+<polyline points="78.0,384.0 108.6,457.1 139.2,465.8 169.8,457.1 200.3,425.8 230.9,424.0 261.5,415.3 292.1,399.7 322.7,394.4 353.3,396.2 383.9,417.1 414.4,431.0 445.0,462.3 475.6,479.7 506.2,471.0 536.8,479.7 567.4,495.4 598.0,460.6 628.6,488.4 659.1,495.4 689.7,424.0 720.3,384.0 750.9,439.7 781.5,481.5 812.1,422.3 842.7,438.0 873.2,448.4 903.8,451.9 934.4,474.5 965.0,451.9" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="78" y1="582" x2="102" y2="582" stroke="#2563eb" stroke-width="3"/><text x="109" y="587" font-size="14" font-family="sans-serif">北京</text>
+<polyline points="78.0,250.0 108.6,237.8 139.2,243.0 169.8,326.6 200.3,361.4 230.9,317.9 261.5,250.0 292.1,229.1 322.7,225.6 353.3,255.2 383.9,263.9 414.4,269.1 445.0,312.6 475.6,387.5 506.2,385.7 536.8,378.8 567.4,344.0 598.0,281.3 628.6,349.2 659.1,392.7 689.7,302.2 720.3,291.7 750.9,337.0 781.5,357.9 812.1,274.3 842.7,246.5 873.2,190.8 903.8,236.0 934.4,223.9 965.0,157.7" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="233" y1="582" x2="257" y2="582" stroke="#dc2626" stroke-width="3"/><text x="264" y="587" font-size="14" font-family="sans-serif">上海</text>
+<polyline points="78.0,75.9 108.6,79.4 139.2,81.1 169.8,180.3 200.3,246.5 230.9,227.3 261.5,157.7 292.1,143.8 322.7,154.2 353.3,149.0 383.9,129.9 414.4,103.7 445.0,156.0 475.6,209.9 506.2,295.2 536.8,250.0 567.4,223.9 598.0,161.2 628.6,208.2 659.1,243.0 689.7,265.6 720.3,190.8 750.9,182.1 781.5,196.0 812.1,166.4 842.7,143.8 873.2,129.9 903.8,100.3 934.4,91.6 965.0,96.8" fill="none" stroke="#16a34a" stroke-width="2.5"/>
+<line x1="388" y1="582" x2="412" y2="582" stroke="#16a34a" stroke-width="3"/><text x="419" y="587" font-size="14" font-family="sans-serif">广州</text>
+<text x="500.0" y="595" text-anchor="middle" font-size="13" font-family="Arial,sans-serif">Date</text>
+<text x="18" y="300" transform="rotate(-90 18 300)" text-anchor="middle" font-size="13" font-family="Arial,sans-serif">Temperature (°C)</text>
+<text x="990" y="590" text-anchor="end" font-size="10" font-family="Arial,sans-serif">Data: Open-Meteo</text>
+</svg>
